@@ -24,4 +24,4 @@ List of components used in the DIY Portable MP3 Player project.
 
 - Jumper Wires
 - Breadboard (for prototyping)
-
+- USB Type-C cable
