@@ -1,14 +1,27 @@
-COMPONENTS:
+# COMPONENTS
 
-ESP32-C3 supermini
-DFplayer mini
-3.5mm TRRS module
-1.8inch TFT display (ST7735)
-1Kohm Resistor
-1000uF 25V Electrolyric capacitor
-0.1uF 50V Ceramic capacitor
+List of components used in the DIY Portable MP3 Player project.
 
-*
-Jumper cables
-4GB memory card
-*
+## Main Components
+
+| Component | Quantity |
+|---|---:|
+| ESP32-C3 SuperMini | 1 |
+| DFPlayer Mini | 1 |
+| 3.5mm TRRS Audio Jack Module | 1 |
+| 1.8-inch TFT Display (ST7735) | 1 |
+| 1KΩ Resistor | 1 |
+| 1000µF 25V Electrolytic Capacitor | 1 |
+| 0.1µF 50V Ceramic Capacitor | 1 |
+
+## Storage
+
+| Component | Quantity |
+|---|---:|
+| microSD Card (4GB) | 1 |
+
+## Miscellaneous
+
+- Jumper Wires
+- Breadboard (for prototyping)
+
