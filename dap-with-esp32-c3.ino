@@ -1,11 +1,9 @@
-
 #include <Arduino.h>
 #include <SPI.h>
 #include <Adafruit_GFX.h>
 #include <Adafruit_ST7735.h>
 #include <DFRobotDFPlayerMini.h>
 
-// ---------------- TFT PINS ----------------
 
 #define TFT_SCK  4
 #define TFT_MOSI 6
@@ -13,18 +11,15 @@
 #define TFT_DC   3
 #define TFT_RST  10
 
-// ---------------- DFPLAYER PINS ----------------
 
 #define DF_RX 1
 #define DF_TX 0
 
-// ---------------- BUTTON PINS ----------------
 
 #define BTN_PREV 5
 #define BTN_PLAY 20
 #define BTN_NEXT 21
 
-// ---------------- TRACK SETTINGS ----------------
 
 #define TOTAL_TRACKS 3
 
@@ -32,14 +27,12 @@ int currentTrack = 1;
 bool isPlaying = true;
 bool dfConnected = false;
 
-// ---------------- OBJECTS ----------------
 
 Adafruit_ST7735 tft(TFT_CS, TFT_DC, TFT_RST);
 
 HardwareSerial dfSerial(1);
 DFRobotDFPlayerMini player;
 
-// ---------------- BUTTON STRUCT ----------------
 
 struct Button {
   int pin;
@@ -52,7 +45,6 @@ Button prevButton = {BTN_PREV, HIGH, HIGH, 0};
 Button playButton = {BTN_PLAY, HIGH, HIGH, 0};
 Button nextButton = {BTN_NEXT, HIGH, HIGH, 0};
 
-// ---------------- BUTTON DEBOUNCING ----------------
 
 bool buttonPressed(Button &button) {
 
@@ -80,7 +72,6 @@ bool buttonPressed(Button &button) {
   return false;
 }
 
-// ---------------- DISPLAY UI ----------------
 
 void drawPlayerUI() {
 
@@ -149,7 +140,6 @@ void drawPlayerUI() {
   tft.print("Volume: 15");
 }
 
-// ---------------- PLAY TRACK ----------------
 
 void playTrack() {
 
@@ -163,7 +153,6 @@ void playTrack() {
   drawPlayerUI();
 }
 
-// ---------------- NEXT TRACK ----------------
 
 void nextTrack() {
 
@@ -176,7 +165,6 @@ void nextTrack() {
   playTrack();
 }
 
-// ---------------- PREVIOUS TRACK ----------------
 
 void previousTrack() {
 
@@ -189,7 +177,6 @@ void previousTrack() {
   playTrack();
 }
 
-// ---------------- PLAY / PAUSE ----------------
 
 void togglePlayPause() {
 
@@ -210,8 +197,6 @@ void togglePlayPause() {
 
   drawPlayerUI();
 }
-
-// ---------------- SETUP ----------------
 
 void setup() {
 
@@ -274,8 +259,6 @@ void setup() {
     drawPlayerUI();
   }
 }
-
-// ---------------- LOOP ----------------
 
 void loop() {
 
