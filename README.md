@@ -19,7 +19,7 @@ A compact, standalone MP3 player built using the ESP32-C3 Super Mini, featuring 
 |---|---|
 | ESP32-C3 Super Mini | Main controller |
 | DFPlayer Mini | Audio playback |
-| ST7735 TFT (1.8") | Display |
+| ST7735 TFT (1.8inch) | Display |
 | microSD Card | Music storage |
 | Tactile Push Buttons | User controls |
 | 3.5mm Audio Jack | Audio output |
